@@ -1,3 +1,4 @@
+
 """ For this lab, you will use conditional statements to determine whether commuting is possible based on the weather, the distance to travel, and the availability of a vehicle.
 
 Objective: Fulfill the user stories below and get all the tests to pass to complete the lab.
@@ -42,10 +43,14 @@ Task:14. You should use the print() function to display the result.
 Task:15. When distance_mi is a falsy value, the program should print False.
 Task:16. When the distance is 1 mile or less and it is not raining, the program should print True.
 Task:17. When the distance is 1 mile or less and it is raining, the program should print False.
-Task:18. When the distance is between 1 mile (excluded) and 6 miles (included), and it is raining with no bike, the program should print False.
-Task:19. When the distance is between 1 mile (excluded) and 6 miles (included), it is not raining but no bike is available, the program should print False.
-Task:20. When the distance is between 1 mile (excluded) and 6 miles (included), a bike is available, and it is not raining, the program should print True.
-Task:21. When the distance is between 1 mile (excluded) and 6 miles (included), a bike is available, and it is raining, the program should print False.
+Task:18. When the distance is between 1 mile (excluded) and 6 miles (included), and it is raining with no bike, the program
+should print False.
+Task:19. When the distance is between 1 mile (excluded) and 6 miles (included), it is not raining but no bike is available, the program 
+should print False.
+Task:20. When the distance is between 1 mile (excluded) and 6 miles (included), a bike is available, and it is not raining, the program
+should print True.
+Task:21. When the distance is between 1 mile (excluded) and 6 miles (included), a bike is available, and it is raining, the program 
+should print False.
 Task:22. When the distance is greater than 6 miles and a ride share app is available, the program should print True.
 Task:23. When the distance is greater than 6 miles and a car is available, the program should print True.
 Task:24. When the distance is greater than 6 miles and neither a car nor a ride-share app is available, the program should print False."""
